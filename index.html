@@ -3,23 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trip Logger — Plan &amp; Log Your Trips</title>
-  <meta name="description" content="Trip Logger is a local-first, cross-platform trip planning and logging app for Windows and Android with day-by-day itineraries, photo galleries, expense tracking, and optional Google Drive sync.">
+  <title>Swimming Beaver Apps</title>
+  <meta name="description" content="Independent apps by Swimming Beaver for Windows and Android, including Trip Logger.">
   <link rel="icon" type="image/png" href="/assets/logo.png">
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="/trip-logger/">
-        <img src="/assets/logo.png" alt="Trip Logger logo" width="36" height="36">
-        <span>Trip Logger</span>
+      <a class="brand" href="/">
+        <span>Swimming Beaver Apps</span>
       </a>
       <nav class="site-nav" aria-label="Primary navigation">
-        <a href="/trip-logger/" aria-current="page">Home</a>
-        <a href="#features">Features</a>
-        <a href="#google-drive">Google Drive Sync</a>
-        <a href="/privacy/">Privacy Policy</a>
+        <a href="/" aria-current="page">Apps</a>
+        <a href="/trip-logger/">Trip Logger</a>
+        <a href="mailto:mifan@swimmingbeaver.club">Contact</a>
       </nav>
     </div>
   </header>
@@ -27,137 +25,56 @@
   <main>
     <section class="hero">
       <div class="container">
-        <div class="hero-card">
-          <img class="hero-logo" src="/assets/logo.png" alt="Trip Logger app icon" width="108" height="108">
+        <div class="hero-card" style="grid-template-columns: 1fr;">
           <div>
             <div class="badge-row">
               <span class="badge">Windows &amp; Android</span>
-              <span class="badge coral">Local-First</span>
+              <span class="badge coral">Swimming Beaver</span>
             </div>
-            <h1>Trip Logger</h1>
-            <p class="hero-lead">
-              A cross-platform, local-first app for planning and logging your trips. Organise day-by-day itineraries,
-              multi-modal transport, EXIF-aware photo galleries, receipt-backed expenses, and Google Maps links — all
-              stored privately on your device with optional Google Drive sync and sharing.
+            <h1>Swimming Beaver Apps</h1>
+            <p class="hero-lead" style="margin-bottom: 0;">
+              A home for independent, thoughtfully built apps for Windows and Android. Browse the apps below for
+              feature details, documentation, and privacy policies.
             </p>
-            <div class="actions">
-              <a class="btn btn-primary" href="#features">Explore Features</a>
-              <a class="btn btn-secondary" href="/privacy/">Read Privacy Policy</a>
-            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="features">
+    <section class="section" id="apps">
       <div class="container">
-        <h2>Everything you need for every trip</h2>
-        <p class="section-intro">
-          Trip Logger is built to work completely offline while travelling, with responsive layouts tailored for both
-          Windows desktops and Android phones or tablets.
-        </p>
+        <h2>Our Apps</h2>
         <div class="grid">
           <article class="card">
-            <div class="card-icon" aria-hidden="true">&#128197;</div>
-            <h3>Day-by-Day Itineraries</h3>
-            <p>
-              Plan activities, accommodation stays, meals, notes, and multi-modal transport legs (train, plane, bus,
-              ferry, car, walk, or other) with booking references, durations, and drag-to-reorder days.
+            <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 14px;">
+              <img src="/assets/logo.png" alt="Trip Logger app icon" width="52" height="52" style="border-radius: 12px; display: block;">
+              <div>
+                <h3 style="margin-bottom: 4px;">Trip Logger</h3>
+                <div class="badge-row" style="margin-bottom: 0;">
+                  <span class="badge">Windows &amp; Android</span>
+                  <span class="badge coral">Local-First</span>
+                </div>
+              </div>
+            </div>
+            <p style="margin-bottom: 20px;">
+              Plan and log trips with day-by-day itineraries, multi-modal transport, EXIF-aware photo galleries,
+              receipt-backed expenses, Google Maps links, and optional Google Drive sync and sharing.
             </p>
-          </article>
-
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">&#128247;</div>
-            <h3>EXIF-Aware Photo Galleries</h3>
-            <p>
-              Attach photos to each day of a trip with captions, automatic EXIF timestamp and GPS extraction,
-              reverse-geocoded location pills, and links directly to itinerary activities.
-            </p>
-          </article>
-
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">&#128176;</div>
-            <h3>Spending Charts &amp; Receipts</h3>
-            <p>
-              Track budgets and actual spending by category or day with currency-aware totals, activity links, and
-              receipt photo uploads saved locally alongside your trip.
-            </p>
-          </article>
-
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">&#128205;</div>
-            <h3>Google Maps Integration</h3>
-            <p>
-              Store addresses for activities, cities, and accommodation with one-tap Google Maps links and multi-city
-              route directions when you are on the move.
-            </p>
-          </article>
-
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">&#128190;</div>
-            <h3>Offline-First Local Storage</h3>
-            <p>
-              Your itineraries, photos, and expenses live in a local SQLite database on your device. No account or
-              internet connection is required to use Trip Logger.
-            </p>
-          </article>
-
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">&#9729;</div>
-            <h3>Optional Google Drive Sync &amp; Sharing</h3>
-            <p>
-              Connect your Google account only if you choose to back up trips to your own Google Drive folder, share
-              trip folders with travel companions by email, or export offline Markdown summaries.
-            </p>
+            <div class="actions">
+              <a class="btn btn-primary" href="/trip-logger/">Open Trip Logger</a>
+              <a class="btn btn-secondary" href="/privacy/">Privacy Policy</a>
+            </div>
           </article>
         </div>
-      </div>
-    </section>
-
-    <section class="section" id="google-drive">
-      <div class="container">
-        <div class="callout">
-          <h2>How Trip Logger Uses Google Drive</h2>
-          <p>
-            Signing in with Google is <strong>completely optional</strong>. If you enable Google Drive sync in
-            Settings, Trip Logger requests access to Google Drive solely to carry out actions you initiate:
-          </p>
-          <ul>
-            <li>Browse and select an existing or new Google Drive folder as your personal sync root.</li>
-            <li>Upload and sync trip data (<code>trip.json</code>), day photos, and receipt images into per-trip subfolders inside your chosen folder.</li>
-            <li>Import shared trip folders and manage viewer or editor sharing permissions for collaborators you explicitly add by email.</li>
-          </ul>
-          <p>Trip folders in your Google Drive follow a simple, readable layout you own and control:</p>
-          <pre class="code-block"><code>&lt;Your Chosen Root Folder&gt;/
-└── &lt;trip-slug&gt;-&lt;short-id&gt;/
-    ├── trip.json
-    ├── photos/&lt;photo-uuid&gt;.jpg
-    └── receipts/&lt;expense-uuid&gt;.jpg</code></pre>
-          <p>
-            We do not operate a backend server that collects or sells your data. For full details on data access,
-            Google API Services User Data Policy compliance, and deletion instructions, please read our
-            <a href="/privacy/">Privacy Policy</a>.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="contact">
-      <div class="container">
-        <h2>Support &amp; Contact</h2>
-        <p class="section-intro">
-          Have a question about Trip Logger or your privacy? Contact us at
-          <a href="mailto:mifan@swimmingbeaver.club">mifan@swimmingbeaver.club</a>.
-        </p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>&copy; 2027 Trip Logger &middot; Swimming Beaver</span>
+      <span>&copy; 2027 Swimming Beaver</span>
       <div class="footer-links">
-        <a href="/trip-logger/">Trip Logger Home</a>
+        <a href="/trip-logger/">Trip Logger</a>
         <a href="/privacy/">Privacy Policy</a>
         <a href="mailto:mifan@swimmingbeaver.club">mifan@swimmingbeaver.club</a>
       </div>
