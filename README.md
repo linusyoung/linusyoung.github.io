@@ -1,24 +1,23 @@
-# Swimming Beaver — Public App Pages
+# Swimming Beaver Apps
 
-Public static site hosted on GitHub Pages for Swimming Beaver applications, including home pages and OAuth-compliant privacy policies.
+Public static site hosted on GitHub Pages at **`https://apps.swimmingbeaver.club/`** (`linusyoung.github.io`) for Swimming Beaver applications, including app home pages and OAuth-compliant privacy policies.
 
 ## Paths
 
-- `/` — Trip Logger home page
+- `/` — Swimming Beaver Apps directory hub
 - `/trip-logger/` — Trip Logger home page
 - `/tirp-logger/` — Redirect to `/trip-logger/` (covers previous typo URL)
 - `/privacy/` — Trip Logger Privacy Policy
 
-## Custom Domain Setup
+## Custom Domain Setup (Cloudflare DNS)
 
-To serve this site on a subdomain (recommended if `swimmingbeaver.club` already hosts another service):
+1. In Cloudflare DNS for `swimmingbeaver.club`, add:
+   - **Type:** `CNAME`
+   - **Name:** `apps`
+   - **Target:** `linusyoung.github.io`
+   - **Proxy status:** **DNS only** (grey cloud) while GitHub Pages verifies the domain and provisions the HTTPS certificate.
+2. Once verified, enable **Enforce HTTPS** in GitHub → **Settings → Pages**.
 
-1. Add a `CNAME` DNS record at your registrar/DNS provider:
-   - Host/Name: `trip-logger`
-   - Target: `linusyoung.github.io`
-2. Add a `CNAME` file containing `trip-logger.swimmingbeaver.club` to this repository (or configure it in **Settings → Pages → Custom domain**).
+## Adding More Apps
 
-To serve on the root domain `swimmingbeaver.club` instead:
-
-1. Point the apex `A` records to GitHub Pages IPs (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`).
-2. Add a `CNAME` file containing `swimmingbeaver.club` to this repository (or set it in **Settings → Pages → Custom domain**).
+Add a new app card to the `.grid` inside `index.html`, then create a dedicated subfolder (for example, `my-app/index.html`) and its privacy policy page if required.
