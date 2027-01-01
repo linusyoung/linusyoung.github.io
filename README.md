@@ -8,6 +8,8 @@ Public static site hosted on GitHub Pages at **`https://apps.swimmingbeaver.club
 - `/trip-logger/` — Trip Logger home page
 - `/tirp-logger/` — Redirect to `/trip-logger/` (covers previous typo URL)
 - `/privacy/` — Trip Logger Privacy Policy
+- `/fivehundreds/` — 500 Score Keeping home page
+- `/fivehundreds/privacy/` — 500 Score Keeping Privacy Policy
 
 ## Custom Domain Setup (Cloudflare DNS)
 
