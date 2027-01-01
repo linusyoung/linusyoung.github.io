@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Trip Logger</title>
+  <meta name="description" content="Privacy Policy for Trip Logger, explaining local-first data storage, optional Google Drive access, Google API Services User Data Policy Limited Use compliance, and data deletion.">
+  <link rel="icon" type="image/png" href="/assets/logo.png">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/trip-logger/">
+        <img src="/assets/logo.png" alt="Trip Logger logo" width="36" height="36">
+        <span>Trip Logger</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/trip-logger/">Home</a>
+        <a href="/trip-logger/#features">Features</a>
+        <a href="/trip-logger/#google-drive">Google Drive Sync</a>
+        <a href="/privacy/" aria-current="page">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="doc-container">
+      <article class="doc-card">
+        <h1>Privacy Policy</h1>
+        <p class="doc-meta">
+          <strong>Application:</strong> Trip Logger (Windows &amp; Android)<br>
+          <strong>Effective Date:</strong> 1 January 2027<br>
+          <strong>Last Updated:</strong> 1 January 2027<br>
+          <strong>Contact:</strong> <a href="mailto:mifan@swimmingbeaver.club">mifan@swimmingbeaver.club</a>
+        </p>
+
+        <section>
+          <h2>1. Overview &amp; Local-First Architecture</h2>
+          <p>
+            <strong>Trip Logger</strong> is a local-first, cross-platform trip planning and logging application for
+            Windows and Android developed by Swimming Beaver. You can use Trip Logger completely offline without
+            creating an account or signing in.
+          </p>
+          <p>
+            By default, all of your trips, itineraries, transport details, photos, expenses, and receipt images are
+            stored solely in a local SQLite database and app storage directory on your device. Connecting your Google
+            account for Google Drive sync and trip sharing is completely optional.
+          </p>
+        </section>
+
+        <section>
+          <h2>2. Information Accessed and Collected</h2>
+          <p>Trip Logger accesses only the information required to deliver the features you choose to use:</p>
+          <ul>
+            <li>
+              <strong>Local Trip Data (Stored On-Device):</strong> Trip titles, dates, day-by-day itinerary items,
+              accommodation details, transport legs, addresses, expense entries, budgets, and any photos or receipt
+              images you attach. When you import photos, Trip Logger may read embedded EXIF metadata (such as capture
+              timestamps and GPS coordinates) locally on your device to help organise photos by day and location.
+            </li>
+            <li>
+              <strong>Google Account Details (Optional Sign-In):</strong> If you choose to connect Google Drive,
+              Trip Logger uses Google Sign-In / OAuth 2.0 to retrieve your Google account name and email address so
+              the app can display which account is currently connected inside Settings.
+            </li>
+            <li>
+              <strong>Google Drive Files and Folders (<code>https://www.googleapis.com/auth/drive</code>):</strong>
+              If you enable Google Drive sync, Trip Logger requests access to Google Drive for the following specific
+              purposes:
+              <ul>
+                <li>Listing and browsing folders in your Google Drive so you can pick an existing folder or create a new folder as your sync root.</li>
+                <li>Creating, reading, and updating per-trip subfolders containing <code>trip.json</code>, day photos (<code>photos/&lt;photo-uuid&gt;.jpg</code>), and receipt images (<code>receipts/&lt;expense-uuid&gt;.jpg</code>) for the trips you select to sync.</li>
+                <li>Importing shared trip folders that collaborators have shared with you in Google Drive.</li>
+                <li>Adding or managing Google Drive folder sharing permissions (viewer or editor access) for email addresses you explicitly enter inside the app's Share tab.</li>
+              </ul>
+            </li>
+          </ul>
+          <p>
+            Trip Logger does <strong>not</strong> scan, read, copy, or modify unrelated files or folders in your Google
+            Drive.
+          </p>
+        </section>
+
+        <section>
+          <h2>3. How We Use Your Information</h2>
+          <p>We use your information strictly to provide core application functionality:</p>
+          <ul>
+            <li>Store, display, and organise your trips, itineraries, photos, and expenses locally on your device.</li>
+            <li>Synchronise the trips you select with your chosen Google Drive folder so you can back up trips or access them across your own devices.</li>
+            <li>Share trip folders with collaborators you specifically invite via Google Drive permissions.</li>
+            <li>Generate offline Markdown summaries or open Google Maps links when you tap them.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>4. Google API Services User Data Policy (Limited Use Disclosure)</h2>
+          <div class="limited-use-box">
+            Trip Logger's use and transfer to any other app of information received from Google APIs will adhere to the
+            Google API Services User Data Policy, including the Limited Use requirements.
+          </div>
+          <p>In particular:</p>
+          <ul>
+            <li>We do <strong>not</strong> operate any backend server that collects, stores, or processes your trip data or Google user data.</li>
+            <li>We do <strong>not</strong> sell, rent, or transfer your Google user data or personal information to third parties, data brokers, or advertisers.</li>
+            <li>We do <strong>not</strong> use your data for targeted advertising, analytics profiling, or credit-worthiness determinations.</li>
+            <li>We do <strong>not</strong> use Google user data obtained through Google Drive APIs to train, fine-tune, or improve artificial intelligence or machine learning models.</li>
+            <li>All communication with Google APIs occurs directly between your device and Google's servers over encrypted HTTPS connections.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>5. Data Storage, Security &amp; Sharing</h2>
+          <ul>
+            <li>
+              <strong>On Your Device:</strong> Trip Logger stores your database, media files, and OAuth session tokens
+              locally within your device's application storage. Please protect your device with an appropriate screen
+              lock or OS account password.
+            </li>
+            <li>
+              <strong>In Your Google Drive:</strong> Synced files remain entirely within your own Google Drive account
+              and are governed by Google's security infrastructure and your Google Drive sharing settings.
+            </li>
+            <li>
+              <strong>Third-Party Links:</strong> Tapping a Google Maps link opens Google Maps in your browser or Maps
+              app, which is governed by Google's own privacy policy.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>6. Data Retention &amp; Deletion</h2>
+          <p>Because Trip Logger does not store your data on any developer-operated server, you retain full control over retention and deletion at all times:</p>
+          <ol>
+            <li>
+              <strong>Disconnect Google Drive:</strong> Open Trip Logger &rarr; <strong>Settings</strong> and sign out
+              / disconnect your Google account to remove locally stored OAuth tokens from your device.
+            </li>
+            <li>
+              <strong>Revoke Google Access:</strong> You can revoke Trip Logger's access to your Google account at any
+              time via your Google Account permissions page at
+              <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>.
+            </li>
+            <li>
+              <strong>Delete Local App Data:</strong> Delete individual trips inside Trip Logger, clear the app's
+              storage, or uninstall Trip Logger to permanently remove locally stored databases, photos, and receipts.
+            </li>
+            <li>
+              <strong>Delete Synced Cloud Data:</strong> Delete your Trip Logger folder directly inside Google Drive
+              to permanently remove synced copies of <code>trip.json</code>, photos, and receipts.
+            </li>
+          </ol>
+        </section>
+
+        <section>
+          <h2>7. Children's Privacy</h2>
+          <p>
+            Trip Logger is not directed at children under 13 years of age, and we do not knowingly collect personal
+            information from children.
+          </p>
+        </section>
+
+        <section>
+          <h2>8. Changes to This Privacy Policy</h2>
+          <p>
+            We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any
+            changes will be posted on this page with an updated "Last Updated" date.
+          </p>
+        </section>
+
+        <section>
+          <h2>9. Contact Us</h2>
+          <p>
+            If you have any questions, concerns, or requests regarding this Privacy Policy or Trip Logger's data
+            practices, please contact:
+          </p>
+          <p>
+            <strong>Trip Logger / Swimming Beaver</strong><br>
+            Email: <a href="mailto:mifan@swimmingbeaver.club">mifan@swimmingbeaver.club</a>
+          </p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2027 Trip Logger &middot; Swimming Beaver</span>
+      <div class="footer-links">
+        <a href="/trip-logger/">Trip Logger Home</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="mailto:mifan@swimmingbeaver.club">mifan@swimmingbeaver.club</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
